@@ -70,7 +70,6 @@ Agents are markdown definitions with YAML frontmatter. One is a primary orchestr
 | [`writing-human-documents`](skills/writing-human-documents/) | Guides clear, engaging human documents. |
 | [`writing-llm-documents`](skills/writing-llm-documents/) | Guides precise documents for reliable LLM interpretation. |
 | [`writing-prds`](skills/writing-prds/) | Guides authoring and review of product requirements documents. |
-| [`writing-typescript`](skills/writing-typescript/) | Defines the project's TypeScript conventions and rules. |
 
 ## Using This Source
 
