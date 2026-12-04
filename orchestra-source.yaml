@@ -86,4 +86,7 @@ packages:
   - name: writing-prds
     type: skill
     path: skills/writing-prds/
+  - name: writing-typescript
+    type: skill
+    path: skills/writing-typescript/
 
